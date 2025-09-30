@@ -1,0 +1,31 @@
+/* upload.css - Style cho trang upload hình ảnh */
+
+body {
+    padding: 20px;
+}
+
+.preview-container {
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#imagePreview {
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    display: none;
+}
+
+.success-message {
+    display: none;
+    padding: 10px;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+    margin-top: 15px;
+    color: #155724;
+}
